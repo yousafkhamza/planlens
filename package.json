@@ -62,12 +62,12 @@
     "prepublishOnly": "npm run check"
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^1.12.0",
-    "@biomejs/biome": "^2.6.8",
+    "@anthropic-ai/sdk": "^1.14.0",
+    "@biomejs/biome": "^2.6.9",
     "@resvg/resvg-js": "^2.6.2",
-    "@types/jsdom": "^21.1.7",
-    "@types/node": "^22.20.5",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
     "ajv": "^8.20.0",
     "esbuild": "^0.28.2",
     "jsdom": "^31.0.1",
